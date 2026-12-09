@@ -1,0 +1,20 @@
+# Runtime state and mailbox identifiers
+*.jsonl
+*-preview.csv
+pending-move*.json
+archive.lock
+
+# Local output folders
+logs/
+output/
+state/
+
+# PowerShell tooling
+TestResults/
+*.clixml
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
